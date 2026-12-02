@@ -216,3 +216,5 @@ footer.site .fbar{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;pad
   .nav-links a{padding:12px 24px;width:100%}
   .nav-cta{display:inline-block;margin:10px 24px}
 }
+
+.proof-note{margin:22px auto 0;max-width:760px;text-align:center;font-size:11.5px;line-height:1.5;opacity:.65}
