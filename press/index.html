@@ -21,6 +21,11 @@
 <style>
 /* ===== Press page additions (uses the shared palette) ===== */
 .press-logos .cover{font-style:normal}
+.press-logos a{color:inherit;text-decoration:none}
+.press-logos a span{border-bottom:1px solid var(--edge)}
+.press-logos a:hover span{opacity:1;border-color:var(--coral)}
+.press-latest{text-align:center;margin-top:18px;font-size:14px;color:var(--muted)}
+.press-latest a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .press-logos .cover em{font-family:'Inter',sans-serif;font-style:normal;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-left:6px;vertical-align:middle;opacity:1}
 .stats-sec{padding:64px 0 70px}
 .stats{display:grid;grid-template-columns:1fr;gap:18px;margin-top:8px}
@@ -123,7 +128,8 @@ h1,h2,h3{text-wrap:balance}
 <div class="press">
   <div class="wrap">
     <div class="label">As featured in</div>
-    <div class="press-logos"><span>Vogue</span><span>Refinery29</span><span>The Independent</span><span>USA Today</span><span>People</span><span class="cover">Auralis <em>cover, April 2027</em></span></div>
+    <div class="press-logos"><span>Vogue</span><span>Refinery29</span><span>The Independent</span><span>USA Today</span><span>People</span><a href="https://atxwoman.com/2026/12/08/i-lost-everything-twice-austin-is-where-i-started-over/" target="_blank" rel="noopener"><span>Austin Woman</span></a><span class="cover">Auralis <em>cover, April 2027</em></span></div>
+    <p class="press-latest">Latest: <a href="https://atxwoman.com/2026/12/08/i-lost-everything-twice-austin-is-where-i-started-over/" target="_blank" rel="noopener">&ldquo;I Lost Everything Twice. Austin Is Where I Started Over.&rdquo;</a> Austin Woman, December 2026</p>
   </div>
 </div>
 
