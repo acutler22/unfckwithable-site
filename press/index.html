@@ -87,6 +87,14 @@
 h1,h2,h3{text-wrap:balance}
 .stat-note{margin-top:18px;font-size:12.5px;color:var(--muted);line-height:1.5;max-width:780px}
 .bios{align-items:start}
+.coverage{max-width:880px;margin:0 auto;display:flex;flex-direction:column;border-top:1px solid var(--edge)}
+.cov{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:18px 4px;border-bottom:1px solid var(--edge);text-decoration:none;color:var(--ink);transition:background .2s}
+.cov:hover{background:#fff}
+.cov .pub{font-family:'Cormorant Infant',serif;font-size:24px;font-weight:600;line-height:1.1}
+.cov .pub small{display:block;font-family:'Inter',sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-top:6px}
+.cov .ttl{font-size:16px;line-height:1.5}
+.cov .ttl::after{content:" \2197";color:var(--coral)}
+@media(max-width:560px){.cov{grid-template-columns:1fr;gap:6px}}
 </style>
 </head>
 <body>
@@ -128,7 +136,7 @@ h1,h2,h3{text-wrap:balance}
 <div class="press">
   <div class="wrap">
     <div class="label">As featured in</div>
-    <div class="press-logos"><span>Vogue</span><span>Refinery29</span><span>The Independent</span><span>USA Today</span><span>People</span><a href="https://atxwoman.com/2026/12/08/i-lost-everything-twice-austin-is-where-i-started-over/" target="_blank" rel="noopener"><span>Austin Woman</span></a><span class="cover">Auralis <em>cover, April 2027</em></span></div>
+    <div class="press-logos"><span>Vogue</span><span>Refinery29</span><span>The Independent</span><span>USA Today</span><span>People</span><span>Fox News</span><span>Who What Wear</span><span>Money</span><span>Paper</span><a href="https://atxwoman.com/2026/12/08/i-lost-everything-twice-austin-is-where-i-started-over/" target="_blank" rel="noopener"><span>Austin Woman</span></a><span class="cover">Auralis <em>cover, April 2027</em></span></div>
     <p class="press-latest">Latest: <a href="https://atxwoman.com/2026/12/08/i-lost-everything-twice-austin-is-where-i-started-over/" target="_blank" rel="noopener">&ldquo;I Lost Everything Twice. Austin Is Where I Started Over.&rdquo;</a> Austin Woman, December 2026</p>
   </div>
 </div>
@@ -158,6 +166,23 @@ h1,h2,h3{text-wrap:balance}
     <p class="pull">&ldquo;The cringe was the ticket to the club.&rdquo;</p>
     <p>She spent close to two years hiding from her own camera, convinced people would see a big model turned failing entrepreneur. When she finally started posting like she meant it, she built a system for turning honest stories into DM conversations, and DM conversations into booked sales calls. She went full time in January 2024 with a Claude tab open and a baby on her hip.</p>
     <p>Three years later, Unfckwithable has crossed $2 million in sales at over 70% profit margins, with no investors and a lean team made up mostly of mothers. Ali now teaches the same system to women coaches, holistic practitioners and service providers, who have generated an estimated $4 million+ since joining.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow-c">Selected coverage</span>
+      <h2>In the <span class="accent">press.</span></h2>
+    </div>
+    <div class="coverage">
+      <a class="cov" href="https://atxwoman.com/2026/12/08/i-lost-everything-twice-austin-is-where-i-started-over/" target="_blank" rel="noopener"><div class="pub">Austin Woman<small>December 2026</small></div><div class="ttl">I Lost Everything Twice. Austin Is Where I Started Over. (first-person essay by Ali)</div></a>
+      <a class="cov" href="https://whowhatwear.com/author/ali-tate-cutler" target="_blank" rel="noopener"><div class="pub">Who What Wear<small>Contributor</small></div><div class="ttl">Ali's bylined fashion columns, from lingerie modeling to moving from NYC to Austin</div></a>
+      <a class="cov" href="https://www.foxnews.com/lifestyle/victorias-secret-size-14-model" target="_blank" rel="noopener"><div class="pub">Fox News<small>October 2019</small></div><div class="ttl">Victoria's Secret hires its first size-14 model, Ali Tate Cutler</div></a>
+      <a class="cov" href="https://money.com/victorias-secret-plus-size-model-ali-tate-cutler/" target="_blank" rel="noopener"><div class="pub">Money<small>October 2019</small></div><div class="ttl">Victoria's Secret Finally Hired a Plus-Size Model. Will it Save the Brand?</div></a>
+      <a class="cov" href="https://www.papermag.com/victorias-secret-ali-tate-cutler" target="_blank" rel="noopener"><div class="pub">Paper<small>October 2019</small></div><div class="ttl">Victoria's Secret Hired Its First Ever Plus Size Model</div></a>
+      <a class="cov" href="https://www.rte.ie/lifestyle/fashion/2019/1011/1082569-victoria-secret-features-first-plus-size-model-in-new-campaign" target="_blank" rel="noopener"><div class="pub">RT&Eacute;<small>October 2019</small></div><div class="ttl">Victoria's Secret features first plus size model in new campaign</div></a>
+    </div>
   </div>
 </section>
 
